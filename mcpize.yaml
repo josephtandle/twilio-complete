@@ -1,0 +1,17 @@
+name: twilio-complete
+display_name: "Twilio Complete"
+description: "Complete Twilio MCP server. Send SMS and WhatsApp, make voice calls, manage phone numbers, verify users, and lookup carrier info — all from your AI assistant."
+tagline: "Stop writing Twilio boilerplate for every SMS workflow."
+version: 1
+runtime: typescript
+env:
+  - name: TWILIO_ACCOUNT_SID
+    description: Twilio Account SID
+    required: true
+  - name: TWILIO_AUTH_TOKEN
+    description: Twilio Auth Token
+    required: true
+  - name: TWILIO_PHONE_NUMBER
+    description: Your Twilio phone number (e.g. +14155552671)
+    required: false
+tags: [twilio, sms, voice, whatsapp, communication, phone, verification, automation]
